@@ -2,6 +2,8 @@
 
 Clickable UI/UX prototype for a multi-tenant SaaS that gives every Egyptian teacher (and tutoring center) their own branded teaching platform.
 
+**Live demo:** <https://farghl2.github.io/fasl-teachers-platform/> (opens the demo hub)
+
 > **Prototype only.** Mock data, no backend, no real payments, OTP, WhatsApp or DRM. All names, numbers and phone numbers are fictional.
 
 ## What's inside
